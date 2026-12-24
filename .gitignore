@@ -1,0 +1,17 @@
+.cache/
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.log
+.env*
+*.pfx
+*.pem
+*.key
+*.exe
+*.dll
+*.zip
+.vs/
+.vscode/
+LiveWallShare/
+wall.json
